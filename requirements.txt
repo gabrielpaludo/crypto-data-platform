@@ -1,0 +1,7 @@
+requests
+pandas
+google-cloud-storage
+google-cloud-bigquery
+pyspark
+apache-airflow
+python-dotenv
